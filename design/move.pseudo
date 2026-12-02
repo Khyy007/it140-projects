@@ -1,25 +1,21 @@
-# Project One Move-Between-Rooms Pseudocode
-#
-# Graded checkpoint: Module Five Project One
-# Later use: conceptual support for M6; movement design for M7
-#
-# Review the course-provided movement flowchart before completing this file.
-# Write pseudocode, not Python code. Use clear indentation and course-appropriate
-# keywords such as INPUT, OUTPUT, IF, ELSE, WHILE, SET, or similar terms.
+WHILE game_is_running is TRUE:
+    DISPLAY current_room description and exits
+    PROMPT user for direction -> raw_input
+    direction = lowercase(trim(raw_input))
 
-# TODO 1: Identify the information the movement process needs.
-# Consider the player's current room and movement command.
-
-# TODO 2: Prompt for and receive the player's movement command.
-
-# TODO 3: Validate whether the requested movement is possible from the
-# current room. Show the decision clearly.
-
-# TODO 4: Describe what happens when the movement command is valid.
-# Include the room update and player output.
-
-# TODO 5: Describe what happens when the movement command is invalid.
-# Include the output the player should receive.
-
-# TODO 6: Show how movement fits into repeated gameplay.
-# The final game continues accepting commands until a required ending occurs.
+    IF direction == "quit":
+        DISPLAY "Thanks for playing!"
+        game_is_running = FALSE
+    ELSE IF direction is IN ["north", "south", "east", "west"]:
+        IF direction exists in exits[current_room]:
+            next_room = exits[current_room][direction]
+            IF next_room == villain_room AND length(inventory) < total_items:
+                DISPLAY "Phantom Keeper Vance blocks the Beacon Tower! Collect all 6 items first."
+            ELSE:
+                current_room = next_room
+                DISPLAY "You move " + direction + " into the " + current_room + "."
+        ELSE:
+            DISPLAY "There is no path leading " + direction + " from here."
+    ELSE:
+        DISPLAY "Invalid command. Please enter North, South, East, West, or Quit."
+END WHILE
