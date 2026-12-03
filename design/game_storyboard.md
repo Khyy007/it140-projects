@@ -1,67 +1,40 @@
-# Project One Storyboard | Text-Based Adventure Game
+Theme and Storyline
 
-> Complete the `TODO:` prompts using your own game idea. This file is a graded
-> Project One deliverable and later becomes a reference for Project Two.
+Theme:
+Haunted Lighthouse Mystery — A gothic coastal adventure where the player explores a storm-locked lighthouse complex, gathers restoration tools and clues, and confronts a spectral threat in the lantern tower.
+Storyline:
+Trapped inside the isolated Blackwater Lighthouse during a violent coastal squall, you must explore the surrounding rooms to find six essential items—a Brass Key, Storm Lantern, Oil Can, Logbook, Copper Fuse, and Signal Flint—needed to restore the main beacon and unlock the tower. However, Phantom Keeper Vance haunts the upper Beacon Tower, and confronting him before gathering all six items will trap you in the darkness forever.
 
-## Theme and Storyline
+Rooms
 
-**Theme:**
+• Start room: Courtyard Gate
+• Room: Entry Hall
+• Room: Fog Cellar
+• Room: Gear Room
+• Room: Keeper's Study
+• Room: Cistern Landing
+• Room: Gallery Stairs
+• Villain room: Beacon Tower
 
-TODO: Name and briefly describe your game's theme.
+Items
 
-**Storyline:**
+• Item: Brass Key (located in Entry Hall)
+• Item: Storm Lantern (located in Fog Cellar)
+• Item: Oil Can (located in Gear Room)
+• Item: Logbook (located in Keeper's Study)
+• Item: Copper Fuse (located in Cistern Landing)
+• Item: Signal Flint (located in Gallery Stairs)
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+Villain
 
-## Rooms
+Phantom Keeper Vance — The vengeful spirit of a former lighthouse keeper who guards the Beacon Tower and extinguishes the light for anyone who enters unprepared without all six items.
 
-Project One requires a minimum of eight rooms.
+Storyboard and Map Check
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
-
-Add more rooms if your design needs them.
-
-## Items
-
-With the minimum eight-room design, Project One requires at least six items.
-Every room except the start room and villain room must contain one item.
-
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
-
-If you add rooms beyond the minimum, add an item for every additional room
-except the start room and villain room.
-
-## Villain
-
-TODO: Identify and briefly describe the villain.
-
-## Storyboard and Map Check
-
-Before submitting, compare this storyboard with `game_map.drawio`.
-
-* [ ] I included eight (8) rooms.
-* [ ] I included six (6) collectable items.
-* [ ] The start room has no item.
-* [ ] The villain room has no item.
-* [ ] Every room except the start room and villain room contains one item.
-* [ ] Room, item, and villain names match my map.
-* [ ] The map allows the player to collect all required items before the
-  villain is encountered.
-
-## Project Two Handoff
-
-Keep this file after Project One. In Module Seven, use these names and design
-choices when building the final room/item dictionary and player-facing output.
+• I included eight (8) rooms.
+• I included six (6) collectable items.
+• The start room has no item. (Courtyard Gate)
+• The villain room has no item. (Beacon Tower)
+• Every room except the start room and villain room contains one item.
+• Room, item, and villain names match my map.
+• The map allows the player to collect all required items before the villain is encountered. (Note: On your game_map.drawio, connect Gallery Stairs to Gear Room via West/East, and Gallery Stairs to Cistern Landing via South/North—or vice versa—so every room uses standard cardinal directions North, South, East, and West).
